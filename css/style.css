@@ -19,6 +19,9 @@
 body {
   margin: 0px;
   background-color: white; 
+  font-family: "Quicksand", sans-serif;
+  text-align: center;
+
   }
 body a {
     text-decoration: none;
@@ -36,6 +39,9 @@ nav {
 
 nav p {
   margin: 0px;
+}
+nav a:hover{
+  text-decoration: underline;
 }
 /***********************  Footer Section   **************************/
 footer {
@@ -98,7 +104,7 @@ section h3 {
   background-color: #AD9773;
   color: #000;
   padding: .5em;
-  width: 33%;
+  width: 50%;
   text-align: center;
   border-radius: .5em;
 }
@@ -126,6 +132,7 @@ section a:hover {
 
 /**************   Projects   *****************/
 .three-col {
+  text-align: left;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   margin: 1.5em;
@@ -136,9 +143,10 @@ section a:hover {
 
 .card img {
   width: 100%;
-  height: 20em;
+  height: 40%;
   border-top-right-radius: 1em;
   border-top-left-radius: 1em;
+  
 }
 
 .card {
@@ -155,7 +163,10 @@ section a:hover {
 .card-content {
   padding: 0.5em;
 }
-
+.card ul {
+  display: flex;
+  flex-direction: column;
+}
 .card h2{
   text-align: center;
 }
@@ -175,6 +186,7 @@ section a:hover {
       display: grid;
       grid-template-columns: 1fr;
       column-gap: 0em;
+      gap: 1em;
     }
 }
 
