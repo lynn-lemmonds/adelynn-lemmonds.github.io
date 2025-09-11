@@ -177,6 +177,38 @@ section a:hover {
   text-align: center;
 }
 
+/**************   Contact Page   *****************/
+.one-col {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  align-items: center;
+  margin-top: 2em;
+  margin-bottom: 2em;
+}
+.contact-form {
+  text-align: center;
+}
+
+input {
+  width: 30%;
+  margin: .5em;
+  text-align: center;
+}
+
+textarea {
+  width: 33%;
+  height: 5em;
+}
+
+.submit-button {
+  width: 10%;
+}
+
+#contact-address {
+  margin: 0px;
+}
+
 /**************   Responsiveness   *****************/
 @media (max-width: 680px) {
     nav {
@@ -195,38 +227,9 @@ section a:hover {
       gap: 1em;
     }
     input {
-      width: 100%;
+      width: 80%;
     }
-}
-
-/**************   Contact Page   *****************/
-.one-col {
-  display: flex;
-  flex-direction: column;
-  gap: 1em;
-  align-items: center;
-  margin-top: 2em;
-  margin-bottom: 2em;
-}
-.contact-form {
-  text-align: center;
-}
-
-input {
-    width: 30%;
-  margin: .5em;
-
-}
-
-textarea {
-  width: 33%;
-  height: 5em;
-}
-
-.submit-button {
-  width: 10%;
-}
-
-#contact-address {
-  margin: 0px;
+    textarea {
+      width: 80%;
+    }
 }
