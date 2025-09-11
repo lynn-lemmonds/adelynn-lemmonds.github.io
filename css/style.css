@@ -194,11 +194,17 @@ input {
   width: 30%;
   margin: .5em;
   text-align: center;
+  background-color: #FDFCE8;
+  border-radius: 2em;
+  padding: .25em;
 }
 
 textarea {
   width: 33%;
   height: 5em;
+    background-color: #FDFCE8;
+    border-radius: 2em;
+    padding: .5em;
 }
 
 .submit-button {
