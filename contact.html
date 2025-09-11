@@ -16,18 +16,21 @@
         <p>Adelynn-Mae Lemmonds</p>
         <p><a href="index.html">About Adelynn-Mae Lemmonds</a></p>
     </nav>
-    <h1>Adelynn-Mae Lemmonds</h1>
-    <p>
-        1551 New High Shoals Rd
-        &#9633;
-        (678) 963-6978
-        &#9633;
-        a.m.lemmonds@gmail.com
-    </p>
+    <header>
+        <h1>Contact Adelynn-Mae</h1>
+        <p class="address" id="contact-address">
+            1551 New High Shoals Rd
+            &#9633;
+            (678) 963-6978
+            &#9633;
+            a.m.lemmonds@gmail.com
+        </p>
+    </header>
     <hr>
-    <p>
+    <p class="tagline">
         I'm passionate about developing software and bringing art to life.
     </p>
+    <hr>
     <form action="https://formsubmit.co/a.m.lemmonds@gmail.com" method="POST" class="one-col">
         <!--
      - Include form fields:
@@ -36,13 +39,13 @@
      - Textarea for message
      - Submit button
         -->
-        <label>Name:</label>
+        <label >Name:</label>
         <input type="text" placeholder="name" name="name" required> 
         <label>Email:</label>
         <input type="email" placeholder="email address" name="email" required>
         <label>Message:</label>
         <textarea class="text" name="message"></textarea>
-        <input type="submit" value="Send">
+        <input type="submit" value="Send" class="submit-button">
     </form>
 
     <footer>

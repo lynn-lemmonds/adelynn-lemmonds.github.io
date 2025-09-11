@@ -50,7 +50,10 @@ footer {
 
   background-color: #73A6AD;
   padding: 0.5 em;
-
+  
+  position: fixed;
+  bottom: 0;
+  width: 100%;
 }
 
 
@@ -188,6 +191,9 @@ section a:hover {
       column-gap: 0em;
       gap: 1em;
     }
+    input {
+      width: 100%;
+    }
 }
 
 /**************   Contact Page   *****************/
@@ -196,18 +202,28 @@ section a:hover {
   flex-direction: column;
   gap: 1em;
   align-items: center;
+  margin-top: 2em;
+  margin-bottom: 2em;
 }
 .contact-form {
   text-align: center;
 }
 
 input {
-    width: 80%;
+    width: 30%;
   margin: .5em;
 
 }
 
 textarea {
-     width: 80%;
-  height: 3em;
+  width: 33%;
+  height: 5em;
+}
+
+.submit-button {
+  width: 10%;
+}
+
+#contact-address {
+  margin: 0px;
 }
